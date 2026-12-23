@@ -2,7 +2,7 @@
 
 Selected C++ solutions from ICPC contests and the Eolymp online judge.
 
-- **ICPC 2025–2026 NERC (Northern Eurasia Finals) finalist**, team *AzTU: 4*: 3 problems solved ([official standings](https://nerc.itmo.ru/archive/2025/standings.html))
+- **ICPC 2025–2026, NERC (Northern Eurasia Finals)**: took part with team *AzTU: 4*, 3 problems solved ([official standings](https://nerc.itmo.ru/archive/2025/standings.html))
 - **595 problems solved** on [Eolymp](https://eolymp.com/users/Semed7)
 
 ## ICPC 2025–2026
